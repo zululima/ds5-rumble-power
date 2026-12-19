@@ -4,9 +4,8 @@
 
 # ds5-rumble-power
 
-Turns a DualSense's rumble down on Linux, 12.5% to 100%, for games with no rumble setting.
-[src/installing.md](src/installing.md) says how to hold it for one game and how to remove it.
+ds5-rumble-power now lives in arch-desktop, at
+[https://github.com/zululima/arch-desktop/tree/main/ds5-rumble-power](https://github.com/zululima/arch-desktop/tree/main/ds5-rumble-power),
+with the history of this repository up to b114f3b. This repository is archived.
 
-```bash
-ds5-rumble-power 50
-```
+Code AGPL-3.0-or-later, the rest CC BY-SA 4.0.
